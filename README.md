@@ -1,1 +1,1 @@
-# image-depot
+# image depot
